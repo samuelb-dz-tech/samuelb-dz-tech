@@ -1,100 +1,124 @@
-## 👋 Bem-vindo ao meu GitHub, sou Samuel Brito ♾️
+# 👋 Olá, sou Samuel Diniz
 
-### 💻 Sobre Mim
+### Platform Engineer | SRE | DevOps  
+**Cloud Platforms • Reliability • Automation • Observability • FinOps**
 
-🔧 **DevOps Engineer | SRE | Platform Engineer com foco em Cloud (AWS, Azure e GCP)**  
-Sou apaixonado por automação, confiabilidade e performance. Busco aplicar boas práticas de DevOps e SRE para criar soluções escaláveis, resilientes e seguras. Estou sempre em evolução, explorando novas tecnologias e metodologias.
+Atuo na automação, operação e evolução de plataformas em cloud, com foco em confiabilidade, disponibilidade, segurança, escalabilidade e eficiência operacional.
 
----
+Minha experiência direta com DevOps e Site Reliability Engineering começou na Levva e foi ampliada posteriormente na Fin-X e na InvestPlay, trabalhando com ambientes AWS, Azure e GCP, aplicações containerizadas, Infrastructure as Code, pipelines CI/CD, observabilidade, troubleshooting e otimização de custos.
 
-
-
-### ✨ Experiência com
-
-| Categoria | Ferramentas |
-|-----------|-------------|
-| <img src="https://img.shields.io/badge/-Cloud-444?logo=amazonaws&logoColor=white" /> | AWS, Azure, GCP |
-| <img src="https://img.shields.io/badge/-IaC-444?logo=terraform&logoColor=white" /> | Terraform, OpenTofu, ARM Templates |
-| <img src="https://img.shields.io/badge/-Containers-444?logo=docker&logoColor=white" /> | Docker, Kubernetes (EKS, AKS) |
-| <img src="https://img.shields.io/badge/-CI/CD-444?logo=githubactions&logoColor=white" /> | GitHub Actions, GitLab, Azure DevOps, Bitbucket Pipelines |
-| <img src="https://img.shields.io/badge/-Observabilidade-444?logo=grafana&logoColor=white" /> | Prometheus, Grafana, CloudWatch, Datadog, New Relic, OpenTelemetry, Uptime Kuma |
-| <img src="https://img.shields.io/badge/-Scripts/Git/DevOps-444?logo=gnubash&logoColor=white" /> | Shell scripting (Bash), versionamento com Git, cultura DevOps, FinOps e automação de ambientes |
+Minha atuação busca transformar ambientes complexos em plataformas mais previsíveis, automatizadas, observáveis e preparadas para sustentar o crescimento do negócio.
 
 ---
 
-### 📄 Licenças e Certificações
+## 🎯 Como trabalho
 
-- Alura ![DevOps Engineer](https://img.shields.io/badge/-DevOps%20Engineer-0D1117?logo=devdotto&logoColor=white)
-- FIAP ![Linux Fundamentos](https://img.shields.io/badge/-Linux%20Fundamentos-0D1117?logo=linux&logoColor=white)
-- 4Linux ![Kubernetes Avançado](https://img.shields.io/badge/-Kubernetes%20Avançado-0D1117?logo=kubernetes&logoColor=white)
-- 4Linux ![Docker Containers](https://img.shields.io/badge/-Docker%20Containers-0D1117?logo=docker&logoColor=white)
-- Impacta ![DevOps Professional](https://img.shields.io/badge/-DevOps%20Professional-0D1117?logo=microsoftazure&logoColor=white)
-- 4Linux ![DevOps Essentials](https://img.shields.io/badge/-DevOps%20Essentials-0D1117?logo=linuxfoundation&logoColor=white)
+- **Automação como padrão:** redução de tarefas manuais, inconsistências e riscos operacionais.
+- **Confiabilidade desde o início:** disponibilidade, resiliência e capacidade de recuperação consideradas durante a evolução dos ambientes.
+- **Observabilidade orientada à ação:** métricas, logs, dashboards e alertas que apoiam decisões e aceleram o troubleshooting.
+- **Infraestrutura reproduzível:** provisionamento e padronização de recursos por meio de Infrastructure as Code.
+- **Entrega segura e previsível:** pipelines CI/CD com validações, controle de mudanças e processos de rollback.
+- **Eficiência operacional:** análise de consumo, dimensionamento de recursos e práticas de FinOps.
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+## 🚀 Principais áreas de atuação
+
+| Área | Tecnologias e práticas |
+|---|---|
+| **Cloud Platforms** | AWS, Microsoft Azure e Google Cloud Platform |
+| **Containers & Orchestration** | Docker, Kubernetes, Amazon EKS e Azure AKS |
+| **Infrastructure as Code** | Terraform, OpenTofu, CloudFormation e ARM Templates |
+| **CI/CD** | GitHub Actions, GitLab CI/CD, Azure DevOps e Bitbucket Pipelines |
+| **Observability** | Prometheus, Grafana, CloudWatch, Azure Monitor, Datadog, New Relic e OpenTelemetry |
+| **Automation** | Bash, Shell Script, Python e Git |
+| **Site Reliability** | Troubleshooting, resposta a incidentes, análise de causa raiz e melhoria contínua |
+| **FinOps** | Análise de consumo, otimização de recursos e gestão de custos em cloud |
+
+---
+
+## 🛠️ Core Stack
+
+### Cloud
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-5C4EE5?style=for-the-badge&logo=terraform&logoColor=white)
-![OpenTofu](https://img.shields.io/badge/OpenTofu-4E4E4E?style=for-the-badge&logo=opentofu&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### Containers & Infrastructure as Code
+
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black)
+
+### CI/CD
+
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+
+### Observability
+
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
-![New Relic](https://img.shields.io/badge/NewRelic-0084FF?style=for-the-badge&logo=newrelic&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-FCE303?style=for-the-badge&logo=opentelemetry&logoColor=black)
-![Uptime Kuma](https://img.shields.io/badge/Uptime_Kuma-000000?style=for-the-badge&logoColor=white)
+
+### Automation & Operating Systems
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-### 📌 Repositórios em Destaque
+## 📌 Projetos em destaque
 
-* [`DevOpsLab-HelloWorld`](https://github.com/Samuel-Diniz/DevOpsLab-HelloWorld): Exemplo de pipeline CI/CD com GitHub Actions  
-* [`Desafio-tech`](https://github.com/Samuel-Diniz/Desafio-tech): Desafio prático de automação DevOps  
-* [`Estudos_git`](https://github.com/Samuel-Diniz/Estudos_git): Laboratórios e testes com infra, CI/CD, monitoramento e segurança
+### [DevOpsLab-HelloWorld](https://github.com/samuelb-dz-tech/DevOpsLab-HelloWorld)
 
----
+Laboratório de CI/CD utilizando GitHub Actions para automação do processo de integração e entrega de uma aplicação.
 
-<h3 align="left">📊 Estatísticas do GitHub</h3>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=samuelb-dz-tech&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelb-dz-tech&layout=compact&theme=tokyonight" alt="Top Langs" height="180"/>
-</div>
+**Tecnologias e práticas:** GitHub Actions, automação de pipeline, integração contínua e entrega contínua.
 
 ---
 
-### 📫 Vamos nos conectar
+### [Desafio-tech](https://github.com/samuelb-dz-tech/Desafio-tech)
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuelb-dz-tech)
+Projeto desenvolvido como desafio técnico, aplicando práticas de automação, infraestrutura e organização de processos DevOps.
 
----
-
-### 🔗 Canais e Referências que me inspiram
-
-- [![Fabrício Veronez](https://img.shields.io/badge/-Fabrício%20Veronez-0D1117?logo=youtube&logoColor=red)](https://www.youtube.com/c/FabricioVeronez)
-- [![LinuxTips com Dio](https://img.shields.io/badge/-LinuxTips%20com%20Dio-0D1117?logo=youtube&logoColor=red)](https://www.youtube.com/c/LinuxTips)
-- [![Azure na Prática](https://img.shields.io/badge/-Azure%20na%20Prática-0D1117?logo=youtube&logoColor=red)](https://www.youtube.com/c/Azurenapratica)
-- [![Roadmap.sh](https://img.shields.io/badge/-Roadmap.sh-0D1117?logo=vercel&logoColor=white)](https://roadmap.sh/devops)
-- [![Google Cloud Tech](https://img.shields.io/badge/-Google%20Cloud%20Tech-0D1117?logo=googlecloud&logoColor=white)](https://cloud.google.com/learn)
-
-> _"Automatizar é libertar o time para inovar. Observar é garantir que o sistema fale com você antes de quebrar."_
+**Tecnologias e práticas:** automação, Infrastructure as Code, CI/CD e documentação técnica.
 
 ---
 
-🔄 Este perfil está em constante evolução. Volte sempre para ver novidades e projetos!
+### [Estudos_git](https://github.com/samuelb-dz-tech/Estudos_git)
+
+Repositório de laboratórios e validações técnicas relacionados a infraestrutura, versionamento, pipelines, monitoramento e segurança.
+
+**Tecnologias e práticas:** Git, cloud, CI/CD, observabilidade, automação e segurança.
+
+---
+
+> Os projetos publicados neste perfil utilizam ambientes de laboratório e não expõem credenciais, informações internas ou configurações de ambientes corporativos.
+
+---
+
+## 🎓 Formação e desenvolvimento profissional
+
+- **Engenharia de Software** — Faculdade Facint — Em andamento
+- **DevOps Engineer** — Alura
+- **Linux Fundamentals** — FIAP
+- **Kubernetes Avançado** — 4Linux
+- **Docker Containers** — 4Linux
+- **DevOps Professional** — Impacta
+- **DevOps Essentials** — 4Linux
+
+---
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Samuel_Diniz-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuelb-dz-tech)
+
+Aberto a oportunidades e conexões nas áreas de **Platform Engineering, Site Reliability Engineering, DevOps e Cloud Infrastructure**.
