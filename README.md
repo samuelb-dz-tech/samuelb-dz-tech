@@ -6,7 +6,7 @@
 
 Atuo na automação, operação e evolução de plataformas em cloud, com foco em confiabilidade, disponibilidade, segurança, escalabilidade, observabilidade e eficiência operacional.
 
-Minha experiência direta com DevOps e Site Reliability Engineering começou na Levva e foi ampliada posteriormente na Fin-X e na InvestPlay, trabalhando com ambientes AWS, Azure e GCP, aplicações containerizadas, Infrastructure as Code, pipelines CI/CD, GitOps com Argo CD, monitoramento, troubleshooting, resposta a incidentes e otimização de custos.
+Minha experiência direta com DevOps e Site Reliability Engineering começou na Levva e foi ampliada posteriormente na Fin-X e na Oblic (InvestPlay), trabalhando com ambientes AWS, Azure e GCP, aplicações containerizadas, Infrastructure as Code, pipelines CI/CD, GitOps com Argo CD, monitoramento, troubleshooting, resposta a incidentes e otimização de custos.
 
 Minha atuação busca transformar ambientes complexos em plataformas mais previsíveis, automatizadas, resilientes, observáveis e preparadas para sustentar o crescimento do negócio.
 
